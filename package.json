@@ -1,8 +1,12 @@
-﻿{
+{
   "name": "luma-syntax",
   "displayName": "Luma Language Syntax",
-  "version": "0.1.0",
-  "engines": { "vscode": "^1.70.0" },
+  "description": "Syntax highlighting for the Luma programming language",
+  "version": "0.1.2",
+  "publisher": "lawavybz",
+  "engines": {
+    "vscode": "^1.70.0"
+  },
   "contributes": {
     "languages": [
       {
