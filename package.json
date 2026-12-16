@@ -1,0 +1,22 @@
+﻿{
+  "name": "luma-syntax",
+  "displayName": "Luma Language Syntax",
+  "version": "0.1.0",
+  "engines": { "vscode": "^1.70.0" },
+  "contributes": {
+    "languages": [
+      {
+        "id": "luma",
+        "aliases": ["Luma", "luma"],
+        "extensions": [".luma"]
+      }
+    ],
+    "grammars": [
+      {
+        "language": "luma",
+        "scopeName": "source.luma",
+        "path": "./syntaxes/luma.tmLanguage.json"
+      }
+    ]
+  }
+}
